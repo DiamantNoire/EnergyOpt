@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: energyopt
+    env: docker
+    plan: free
+    region: oregon
+    dockerfilePath: Dockerfile
+    autoDeploy: true
+    branch: main
